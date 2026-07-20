@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="Review your loan application details before submission at Dark Horse Loan Company. Ensure all information is correct for fast processing.">
+        <title>Review Application - Dark Horse Loan Company</title>
+    </head>
+    <body>
+        <header>    
+            <h1>Dark Horse Loan Company</h1>
+            <nav>
+               <a href="index.html">Home</a><br>
+               <a href="personal.html">Step 1: Personal Information</a><br>
+               <a href="employment.html">Step 2: Employment Information</a><br>
+        
+            </nav>
+        </header>
+        <main>
+            <h2>Step 3 of 3: Review Your Application</h2>
+            <p>Please review your application details below before submission:</p>
+            <form action="success.html" method="post">
+                <fieldset>
+                    <legend>Personal Information Summary</legend>
+                    <p>Please confirm your details are correct. If anything is incorrect, go back and fix it.</p>
+                    <label for="confirmName">Full Name:</label>
+                    <input type="text" id="confirmName" name="confirmName" placeholder="Type your full name" required><br><br>
+                    <label for="confirmEmail">Email Address:</label>
+                    <input type="email" id="confirmEmail" name="confirmEmail" placeholder="Confirm your email address" required style="width: 100%; max-width: 200px;"><br><br>
+                    <label for="confirmPhone">Phone Number:</label>
+                    <input type="tel" id="confirmPhone" name="confirmPhone" placeholder="Confirm your phone number" required style="width: 100%; max-width: 200px;"><br><br>
+                    </fieldset>
+                    <fieldset>
+                        <legend>Loan Information Summary</legend>
+                        <p>Please confirm your loan details are correct. If anything is incorrect, go back and fix it.</p>
+                        <label for="confirmLoanAmount">Loan Amount Requested (in NGN):</label>
+                        <input type="number" id="confirmLoanAmount" name="confirmLoanAmount" placeholder="Enter the loan amount you requested" required min="5000" max="5000000" style="width: 100%; max-width: 300px;"><br><br>
+                        <label for="confirmLoanDuration">Loan Duration (in months):</label>
+                        <select id="confirmLoanDuration" name="confirmLoanDuration" required>
+                            <option value="">Select duration</option>
+                            <option value="3">3 months</option>
+                            <option value="6">6 months</option>
+                            <option value="9">9 months</option>
+                            <option value="12">12 months</option>
+                            <option value="18">18 months</option>
+                            <option value="24">24 months</option>
+                            <option value="36">36 months</option>
+                        </select><br><br>
+                            
+                    </fieldset>
+<fieldset>
+                        <legend>Additional Comments</legend>
+                        <label for="additionalComments">If you have any additional comments or information you'd like to provide, please enter them below:</label>
+                        <textarea id="additionalComments" name="additionalComments" placeholder="Enter any additional comments or information here" style="width: 100%; max-width: 400px;" rows="4"></textarea><br><br>
+                        <label for="hearAboutUs">How did you hear about us? (optional)</label>
+                        <select id="hearAboutUs" name="hearAboutUs">
+                            <option value="">Select an option</option>
+                            <option value="socialMedia">Social Media</option>
+                            <option value="friendFamily">Friend/Family</option>
+                            <option value="advertisement">Advertisement</option>
+                            <option value="other">Other</option>
+                        </select><br><br>
+                    </fieldset>
+                    <fieldset>
+                        <legend>Terms and Conditions</legend>
+                        <p>By submitting this application, you confirm that all information provided is accurate and complete. You authorize Dark Horse Loan Company to verify your identity and check your credit history. False information may result in immediate rejection. Interest rate of 5% per month applies. Early repayment is allowed without penalty.</p>
+                        <label for="agreeTerms">I agree to the terms and conditions:</label>
+                        <input type="checkbox" id="agreeTerms" name="agreeTerms" required value="yes"><br>
+                        <label for="agreeAge">I am at least 18 years old:</label>
+                        <input type="checkbox" id="agreeAge" name="agreeAge" required value="yes"><br>
+                        <label for="agreeAccuracy">I confirm that all information provided is accurate:</label>
+                        <input type="checkbox" id="agreeAccuracy" name="agreeAccuracy" required value="yes"><br>
+                        <label for="applicationRef">Your Application Reference Number:</label>
+                        <input type="text" id="applicationRef" name="applicationRef" value="DHL-2026-AUTO" readonly><br><br>
+                        <small>This is auto-generated. You cannot edit this field.</small><br><br>
+                    </fieldset>
+                        <a href="employment.html">Go back to Step 2 to edit your application</a>
+                        &nbsp;&nbsp;
+                        <button type="submit">Submit My Application</button>
+            </form>
+        </main>
+        <footer>
+            <p>&copy; 2026 Dark Horse Loan Company. All rights reserved.</p>
+        </footer>
+    </body> 
+</html>

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="Provide your employment details for loan application at Dark Horse Loan Company. Secure and fast processing for Nigerians.">
+        <title>Employment Information - Dark Horse Loan Company</title>
+    </head>
+    <body>
+        <header>    
+            <h1>Dark Horse Loan Company</h1>
+            <nav>
+               <a href="index.html">Home</a>
+               <a href="personal.html">Step 1: Personal Information</a>
+            </nav>
+        </header>
+        <main>
+            <h2>Step 2 of 3: Employment and Loan Details</h2>
+            <p>Please tell us about your income and what you need the loan for.</p>
+            <form action="review.html" method="post">
+                <fieldset>
+                    <legend>Employment Information</legend>
+                    <p>Employment Status:</p>
+                    <input type="radio" id="employed" name="employment" value="employed" required>
+                    <label for="employed">Employed (Full-time or Part-time)</label><br>
+                    <input type="radio" id="selfEmployed" name="employment" value="selfEmployed" required>
+                    <label for="selfEmployed">Self-Employed or Business Owner</label><br>
+                    <input type="radio" id="Student" name="employment" value="student" required>
+                    <label for="Student">Student</label><br>
+                    <input type="radio" id="unemployed" name="employment" value="unemployed" required>
+                    <label for="unemployed">Unemployed</label><br>
+                    <input type="radio" id="retired" name="employment" value="retired" required>
+                    <label for="retired">Retired</label><br><br>
+                    <label for="employer">Employer/Business Name:</label>
+                    <input type="text" id="employer" name="employer" placeholder="Enter your employer or business name" required minlength="2" maxlength="100" style="width: 100%; max-width: 300px;"><br><br>
+                    <label for="monthlyIncome">Monthly Income (in NGN):</label>
+                    <input type="number" id="monthlyIncome" name="monthlyIncome" placeholder="Enter your monthly income" required min="10000" max="10000000" style="width: 100%; max-width: 200px;"><br><br>
+                    <label for="yearsEmployed">Years Employed (Optional):</label>
+                    <input type="number" id="yearsEmployed" name="yearsEmployed" placeholder="Enter years employed" min="0" max="50" style="width: 100%; max-width: 200px;"><br><br>
+                    <label for="bvn">Bank Verification Number (BVN):</label>
+                    <input type="number" id="bvn" name="bvn" placeholder="Enter your BVN" required pattern="[0-9]{11}" title="BVN must be 11 digits"><br><br>
+                    <label for="loanAmount">Loan Amount Requested (in NGN):</label>
+                    <input type="number" id="loanAmount" name="loanAmount" placeholder="Enter the loan amount you need" required min="5000" max="5000000" style="width: 100%; max-width: 300px;"><br><br>
+                    <label for="loanDuration">Loan Duration (in months):</label>
+                    <select id="loanDuration" name="loanDuration" required>
+                        <option value="">Select duration</option>
+                        <option value="3">3 months</option>
+                        <option value="6">6 months</option>
+                        <option value="9">9 months</option>
+                        <option value="12">12 months</option>
+                        <option value="18">18 months</option>
+                        <option value="24">24 months</option>
+                        <option value="36">36 months</option>
+                    </select><br><br>
+                    <label for="loanPurpose">Purpose of Loan:</label>
+                    <textarea id="loanPurpose" name="loanPurpose" placeholder="Describe the purpose of your loan" required minlength="10" maxlength="200" style="width: 100%; max-width: 300px;" rows="4"></textarea><br><br>
+                <p>Do you have a collateral?</p>
+                <input type="radio" id="collateralYes" name="collateral" value="yes" required>
+                <label for="collateralYes">Yes</label><br>
+                <input type="radio" id="collateralNo" name="collateral" value="no" required>
+                <label for="collateralNo">No</label><br><br>    
+                <small>Having a collateral can improve your loan approval chances.</small>
+                <p>Preferred Repayment Method (select all that apply):</p>
+                <input type="checkbox" id="bankTransfer" name="repaymentMethod" value="bankTransfer">
+                <label for="bankTransfer">Bank Transfer</label>
+                <input type="checkbox" id="mobileMoney" name="repaymentMethod" value="mobileMoney">
+                <label for="mobileMoney">Mobile Money</label>
+                <input type="checkbox" id="cashPayment" name="repaymentMethod" value="cashPayment">
+                <label for="cashPayment">Cash Payment</label><br><br>
+                </fieldset>
+                <a href="personal.html">Back</a>
+                &nbsp;&nbsp;
+                <button type="submit">Next: Review Your Application</button>
+            </form>
+        </main>
+        <footer>
+            <p>&copy; 2024 Dark Horse Loan Company. All rights reserved.</p>
+        </footer>
+    </body>
+</html>
